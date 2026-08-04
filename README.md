@@ -25,11 +25,13 @@ const workers = db.table("workers").where("active", "=", true).all();
 
 ## Development
 
-Install dependencies and run the checks:
+The library requires Node.js 20.12 or newer. Install dependencies and run the
+checks:
 
 ```bash
-npm install
-npm run typecheck
-npm test
-npm run build
+npm ci
+npm run check
 ```
+
+See the [release process](RELEASING.md) and [security policy](SECURITY.md) for
+maintainer procedures.
